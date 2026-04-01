@@ -7,6 +7,8 @@ def compute(expression):
         return num0 + num1
     elif operator == '-':
         return num0 - num1
+    elif operator == '/':
+        return num0 / num 1
     else:
         print('unknown operator!')
         return None
